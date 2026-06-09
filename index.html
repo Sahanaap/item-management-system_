@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Item Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Item Management System</h2>
+
+    <div class="form-container">
+
+        <input
+            type="text"
+            id="itemName"
+            placeholder="Item Name"
+            required
+        >
+
+        <select id="itemType" required>
+            <option value="">Select Item Type</option>
+            <option value="1">Electronics</option>
+            <option value="2">Furniture</option>
+            <option value="3">Clothing</option>
+        </select>
+
+        <input
+            type="date"
+            id="purchaseDate"
+            required
+        >
+
+        <div class="stock-box">
+            <label>
+                <input type="checkbox" id="stockAvailable">
+                Stock Available
+            </label>
+        </div>
+
+        <button onclick="addItem()">Add Item To Purchase</button>
+
+    </div>
+
+    <hr>
+
+     <div class="form-container">
+    <h3>Current Purchase</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Item Name</th>
+                <th>Item Type</th>
+                <th>Purchase Date</th>
+                <th>Stock</th>
+            </tr>
+        </thead>
+
+        <tbody id="purchaseItemsTable">
+        </tbody>
+    </table>
+
+    
+
+    <br>
+
+    <button class="save-btn" onclick="savePurchase()">Save Purchase</button>
+
+    </div>
+
+    <hr>
+
+    
+
+    <h3>All Saved Items</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Type</th>
+                <th>Purchase Date</th>
+                <th>Stock</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="itemTable">
+        </tbody>
+    </table>
+    
+
+    <script src="script.js"></script>
+
+</body>
+</html>
