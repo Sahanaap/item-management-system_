@@ -18,15 +18,15 @@ const db = mysql.createConnection({
 
 db.connect((err) => {
     if (err) {
-        console.log("❌ DB Error:", err);
+        console.log("DB Error:", err);
     } else {
-        console.log("✅ MySQL Connected");
+        console.log("MySQL Connected");
     }
 });
 
 
 app.get("/", (req, res) => {
-    res.send("Backend running 🚀");
+    res.send("Backend running");
 });
 
 
